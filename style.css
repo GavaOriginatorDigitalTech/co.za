@@ -291,3 +291,19 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 @media(max-width:900px){.handover-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.handover-grid article:nth-child(3){border-right:0}.handover-grid article:nth-child(-n+3){border-bottom:1px solid #303a54}}
 @media(max-width:700px){.handover-heading{display:block;padding:45px 0 30px}.handover-heading>p{margin-top:18px;font-size:11px}.handover-grid{grid-template-columns:1fr 1fr}.handover-grid article{min-height:170px;padding:16px 13px}.handover-grid article:nth-child(3){border-right:1px solid #303a54}.handover-grid article:nth-child(2n){border-right:0}.handover-grid article:nth-child(-n+4){border-bottom:1px solid #303a54}.handover-grid h3{font-size:16px;margin-top:22px}.handover-grid p{font-size:9px}.handover-note{font-size:9px}}
 @media(max-width:380px){.handover-grid{grid-template-columns:1fr}.handover-grid article{min-height:0;border-right:0!important;border-bottom:1px solid #303a54}.handover-grid article:last-child{border-bottom:0}.handover-grid h3{margin-top:13px}}
+
+
+/* Clear quotation and proposal process */
+.proposal{background:#101729;border-top:1px solid #26314a;border-bottom:1px solid #26314a}
+.proposal-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:8%;padding:55px 0 28px}
+.proposal-intro h2{font:600 clamp(42px,5vw,62px)/.98 var(--display);letter-spacing:-.07em;margin:12px 0}
+.proposal-intro>p:last-child{max-width:370px;color:#aeb8ca;font-size:12px;line-height:1.8}
+.proposal-steps{display:grid;gap:0}
+.proposal-steps article{display:grid;grid-template-columns:38px 1fr;gap:15px;padding:16px 0;border-bottom:1px solid #303a54}
+.proposal-steps article:first-child{padding-top:0}
+.proposal-steps article:last-child{border-bottom:0}
+.proposal-steps article>span{font:700 10px var(--display);color:var(--lime);padding-top:3px}
+.proposal-steps h3{margin:0 0 6px;font:600 16px var(--display);color:#f4f5fb}
+.proposal-steps p{margin:0;color:#a5afc2;font-size:10px;line-height:1.7}
+.proposal-note{margin:0;padding:15px 18px;border-left:2px solid var(--lime);background:#d3ff5c0b;color:#aeb8ca;font-size:10px;line-height:1.7}
+@media(max-width:700px){.proposal-layout{grid-template-columns:1fr;gap:25px;padding:42px 0 22px}.proposal-intro>p:last-child{font-size:11px}.proposal-steps h3{font-size:15px}.proposal-steps p{font-size:9px}}
