@@ -260,19 +260,3 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 @media(max-width:600px){.founder-photo-frame{width:62px;height:62px;border-radius:15px}}
 @media(prefers-reduced-motion:reduce){.founder-slideshow-image{transition:none}}
 
-
-/* Prominent image directly below the Our Services heading */
-.services-feature-photo{width:100%;height:clamp(150px,22vw,260px);margin:24px 0 8px;border-radius:10px;overflow:hidden;border:1px solid #303a54;background:#151d32;}
-.services-feature-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 38%;}
-@media(max-width:700px){.services-feature-photo{height:180px;margin:20px 0 4px;border-radius:8px}}
-
-
-/* Services image: show the complete picture without dominating the section */
-.services-feature-photo{width:100%;height:clamp(105px,14vw,165px);margin:16px 0 6px;border-radius:10px;overflow:hidden;border:1px solid #303a54;background:#10182a;display:flex;align-items:center;justify-content:center}
-.services-feature-photo img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
-@media(max-width:700px){.services-feature-photo{height:125px;margin:14px 0 4px;border-radius:8px}}
-
-
-/* Services photo used once as a responsive background banner */
-.services-feature-photo{width:100%;height:clamp(115px,15vw,175px);margin:16px 0 6px;border-radius:10px;overflow:hidden;border:1px solid #303a54;background-color:#10182a;background-image:linear-gradient(90deg,rgba(8,13,27,.12),rgba(8,13,27,.12)),url("Ntemi%20Piliso.jpg");background-position:center;background-repeat:no-repeat;background-size:cover;display:block}
-@media(max-width:700px){.services-feature-photo{height:125px;margin:14px 0 4px;border-radius:8px}}
