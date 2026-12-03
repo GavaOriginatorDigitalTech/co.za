@@ -312,3 +312,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 /* Direct verification links in credential cards */
 .credential-verify-link{display:inline-flex;align-items:center;gap:5px;margin-top:10px;color:var(--lime);font:700 10px/1.4 var(--display);text-decoration:none;letter-spacing:.02em}
 .credential-verify-link:hover,.credential-verify-link:focus-visible{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+
+/* Service starting prices */
+.service-price{display:inline-flex;align-items:center;gap:6px;margin:12px 0 16px;padding:8px 11px;border:1px solid #3a465e;border-radius:5px;color:#b9c3d5;font-size:11px;line-height:1.4}.service-price strong{color:var(--lime);font:700 15px var(--display)}.detail-panel .service-price{margin:4px 0 16px}
