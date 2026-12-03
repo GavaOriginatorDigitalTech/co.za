@@ -307,3 +307,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 .proposal-steps p{margin:0;color:#a5afc2;font-size:10px;line-height:1.7}
 .proposal-note{margin:0;padding:15px 18px;border-left:2px solid var(--lime);background:#d3ff5c0b;color:#aeb8ca;font-size:10px;line-height:1.7}
 @media(max-width:700px){.proposal-layout{grid-template-columns:1fr;gap:25px;padding:42px 0 22px}.proposal-intro>p:last-child{font-size:11px}.proposal-steps h3{font-size:15px}.proposal-steps p{font-size:9px}}
+
+
+/* Direct verification links in credential cards */
+.credential-verify-link{display:inline-flex;align-items:center;gap:5px;margin-top:10px;color:var(--lime);font:700 10px/1.4 var(--display);text-decoration:none;letter-spacing:.02em}
+.credential-verify-link:hover,.credential-verify-link:focus-visible{color:#fff;text-decoration:underline;text-underline-offset:3px}
