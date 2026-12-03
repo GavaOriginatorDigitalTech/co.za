@@ -259,3 +259,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 .founder-slideshow-image.is-changing{opacity:.12}
 @media(max-width:600px){.founder-photo-frame{width:62px;height:62px;border-radius:15px}}
 @media(prefers-reduced-motion:reduce){.founder-slideshow-image{transition:none}}
+
+/* Featured image beside the Our Services label */
+.services-kicker-photo{width:42px;height:42px;object-fit:cover;border-radius:50%;border:2px solid #7774ff;margin-left:2px;box-shadow:0 0 0 4px #7774ff22;}
+@media(max-width:700px){.services-kicker-photo{width:36px;height:36px}}
