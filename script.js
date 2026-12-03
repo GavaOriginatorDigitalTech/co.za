@@ -82,3 +82,25 @@ document.querySelectorAll('.service-card[data-service-link]').forEach(card => {
     }
   });
 });
+
+ 
+// Rotate the founder photographs in the profile image space.
+const founderSlideshow = document.querySelector('.founder-slideshow-image');
+if (founderSlideshow) {
+  const founderPhotos = [
+    {src: 'Founder%20graduation.JPG', alt: 'Kabelo Gopane at his graduation'},
+    {src: 'Founder%20at%20DY.jpg', alt: 'Kabelo Gopane at DY'},
+    {src: 'Gava%20Founder.jfif', alt: 'Kabelo Gopane, founder of Gava Originator Digital Tech'},
+    {src: 'Kabeloat%20DY.jpg', alt: 'Kabelo Gopane at DY'}
+  ];
+  let founderPhotoIndex = 0;
+  window.setInterval(() => {
+    founderSlideshow.classList.add('is-changing');
+    window.setTimeout(() => {
+      founderPhotoIndex = (founderPhotoIndex + 1) % founderPhotos.length;
+      founderSlideshow.src = founderPhotos[founderPhotoIndex].src;
+      founderSlideshow.alt = founderPhotos[founderPhotoIndex].alt;
+      founderSlideshow.classList.remove('is-changing');
+    }, 550);
+  }, 3500);
+}
