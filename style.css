@@ -260,6 +260,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 @media(max-width:600px){.founder-photo-frame{width:62px;height:62px;border-radius:15px}}
 @media(prefers-reduced-motion:reduce){.founder-slideshow-image{transition:none}}
 
-/* Featured image beside the Our Services label */
-.services-kicker-photo{width:42px;height:42px;object-fit:cover;border-radius:50%;border:2px solid #7774ff;margin-left:2px;box-shadow:0 0 0 4px #7774ff22;}
-@media(max-width:700px){.services-kicker-photo{width:36px;height:36px}}
+
+/* Prominent image directly below the Our Services heading */
+.services-feature-photo{width:100%;height:clamp(150px,22vw,260px);margin:24px 0 8px;border-radius:10px;overflow:hidden;border:1px solid #303a54;background:#151d32;}
+.services-feature-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 38%;}
+@media(max-width:700px){.services-feature-photo{height:180px;margin:20px 0 4px;border-radius:8px}}
