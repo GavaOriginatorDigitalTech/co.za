@@ -55,7 +55,19 @@
 </head>
 <body>
 <div class="announcement"><span class="pulse"></span> LET'S FIND THE RIGHT SOLUTION <span class="announcement-right">GAVA ORIGINATOR DIGITAL TECH <b>↗</b></span></div>
-<header class="site-header"><a class="brand" href="index.html#home" aria-label="Gava Originator Digital Tech home"><img class="brand-logo" src="logo%202.png" alt="Gava Originator Digital Tech logo"><span class="brand-name">Gava Originator<br><span>Digital Tech</span></span></a><a class="nav-cta" href="services.html">Our services <span>↗</span></a></header>
+<header class="site-header">
+  <a class="brand" href="index.html#home" aria-label="Gava Originator Digital Tech home"><img class="brand-logo" src="logo%202.png" alt="Gava Originator Digital Tech logo"><span class="brand-name">Gava Originator<br><span>Digital Tech</span></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+  <nav id="nav" class="nav" aria-label="Main navigation">
+    <a href="index.html#home">Home</a>
+    <a href="index.html#about">About us</a>
+    <a href="index.html#services">What we do</a>
+    <a href="index.html#work">Our work</a>
+    <a href="index.html#credentials">Credentials</a>
+    <a href="index.html#process">Our approach</a>
+    <a class="nav-cta" href="index.html#contact">Let's talk <span>↗</span></a>
+  </nav>
+</header>
 <main>
 <section class="brief-hero"><div class="eyebrow"><span class="eyebrow-dot"></span> CLIENT DISCOVERY</div><h1>Let's understand<br><span>what you need.</span></h1><p>Answer a few simple questions about the challenge you are facing. Your answers will help us understand your situation and recommend a practical next step. You do not need to know the technical terms.</p></section>
 <section class="brief-wrap" id="questions">
@@ -210,6 +222,38 @@ form.addEventListener('submit',event=>{
   const url='https://wa.me/27706797350?text='+encodeURIComponent(lines.join('\n'));
   window.open(url,'_blank','noopener,noreferrer');
 });
+</script>
+<script>
+(function () {
+  const gavaMenuButton = document.querySelector('.menu-toggle');
+  const gavaNav = document.querySelector('.nav');
+  if (!gavaMenuButton || !gavaNav) return;
+
+  function closeGavaMenu() {
+    gavaMenuButton.setAttribute('aria-expanded', 'false');
+    gavaMenuButton.setAttribute('aria-label', 'Open menu');
+    gavaNav.classList.remove('open');
+  }
+
+  gavaMenuButton.addEventListener('click', function () {
+    const isOpen = gavaMenuButton.getAttribute('aria-expanded') === 'true';
+    gavaMenuButton.setAttribute('aria-expanded', String(!isOpen));
+    gavaMenuButton.setAttribute('aria-label', isOpen ? 'Open menu' : 'Close menu');
+    gavaNav.classList.toggle('open', !isOpen);
+  });
+
+  gavaNav.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', closeGavaMenu);
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') closeGavaMenu();
+  });
+
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 700) closeGavaMenu();
+  });
+})();
 </script>
 </body>
 </html>
