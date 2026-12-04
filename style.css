@@ -361,3 +361,30 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 .proposal-photo{margin:30px 0 0;max-width:440px;border:1px solid #303a54;border-radius:18px;overflow:hidden;background:#172238;box-shadow:0 18px 45px #0003;}
 .proposal-photo img{display:block;width:100%;height:clamp(220px,30vw,340px);object-fit:cover;object-position:center 30%;}
 @media(max-width:700px){.proposal-photo{margin-top:22px;max-width:100%;}.proposal-photo img{height:260px;object-position:center 28%;}}
+
+
+/* Proposal photo: show the complete image without a decorative frame */
+.proposal-photo{
+  margin:30px 0 0;
+  max-width:440px;
+  border:0;
+  border-radius:0;
+  overflow:visible;
+  background:transparent;
+  box-shadow:none;
+}
+.proposal-photo img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+@media(max-width:700px){
+  .proposal-photo{margin-top:22px;max-width:100%}
+  .proposal-photo img{width:100%;height:auto;max-height:none}
+}
