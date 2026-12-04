@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kabelogopane.github.io/Gava-Originator-Digital-Tech/sitemap.xml
+Sitemap: https://gavaoriginatordigitaltech.github.io/Gava-Originator-Digital-Tech/sitemap.xml
