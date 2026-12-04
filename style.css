@@ -316,3 +316,42 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 
 /* Service starting prices */
 .service-price{display:inline-flex;align-items:center;gap:6px;margin:12px 0 16px;padding:8px 11px;border:1px solid #3a465e;border-radius:5px;color:#b9c3d5;font-size:11px;line-height:1.4}.service-price strong{color:var(--lime);font:700 15px var(--display)}.detail-panel .service-price{margin:4px 0 16px}
+
+
+/* Flat, still Gava: remove perspective and 3D motion while keeping the existing brand artwork. */
+.hero-artwork,
+.art-core,
+.service-card,
+.work-preview,
+.steps-grid article,
+.site-header .brand-mark,
+.footer .brand-mark {
+  perspective: none !important;
+  transform-style: flat !important;
+}
+.art-core,
+.art-core:before,
+.art-core:after,
+.hero-logo-3d,
+.site-header .brand-mark,
+.footer .brand-mark,
+.site-header .brand:hover .brand-mark,
+.footer .brand:hover .brand-mark {
+  transform: none !important;
+  animation: none !important;
+}
+.art-ring-one,
+.art-ring-two {
+  transform: rotate(-18deg) !important;
+}
+.dashboard {
+  transform: none !important;
+}
+.service-card:hover {
+  transform: translateY(-5px) !important;
+}
+.work-card:hover .work-preview,
+.project-preview-link:hover .work-preview,
+.project-preview-link:focus-visible .work-preview {
+  transform: translateY(-4px) !important;
+}
