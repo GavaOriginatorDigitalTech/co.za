@@ -243,7 +243,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 .hero{
   background-image:
     linear-gradient(90deg,rgba(7,11,24,.94) 0%,rgba(7,11,24,.82) 48%,rgba(7,11,24,.58) 100%),
-    url("Front%20wallpaper.jpg");
+    url("Front%20wallpaper.webp");
   background-position:center;
   background-size:cover;
   background-repeat:no-repeat;
