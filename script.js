@@ -101,5 +101,5 @@ if (founderSlideshow) {
       founderSlideshow.alt = founderPhotos[founderPhotoIndex].alt;
       founderSlideshow.classList.remove('is-changing');
     }, 1800);
-  }, 30000);
+  }, 15000);
 }
