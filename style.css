@@ -363,3 +363,30 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 .proposal-photo{width:100%;max-width:440px;aspect-ratio:4 / 3;margin:26px 0 0;overflow:hidden;background:transparent}
 .proposal-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 @media(max-width:700px){.proposal-photo{max-width:100%;aspect-ratio:16 / 10;margin-top:20px}}
+
+
+/* Accessibility and mobile readability improvements */
+:focus-visible{
+  outline:3px solid var(--lime);
+  outline-offset:4px;
+}
+.service-card[role="link"]:focus-visible{
+  border-color:var(--lime);
+  box-shadow:0 0 0 3px #d3ff5c35;
+}
+@media(max-width:700px){
+  .service-cards{grid-template-columns:1fr;gap:14px}
+  .service-card,.service-feature,.service-data{grid-column:1;padding:18px}
+  .service-card h3{font-size:21px;line-height:1.15}
+  .service-card>p,.service-feature>p,.service-data>p{
+    min-height:0;
+    font-size:11px;
+    line-height:1.7;
+  }
+  .service-card>p small{font-size:10px;line-height:1.65}
+  .service-details{font-size:11px;line-height:1.7}
+  .card-link{font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .service-card:hover,.work-card:hover .work-preview{transform:none}
+}
