@@ -74,8 +74,7 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
 if (founderSlideshow && !prefersReducedMotion) {
   const founderPhotos = [
     {src: 'Founder%20at%20DY.jpg', alt: 'Kabelo Gopane at DY'},
-    {src: 'Gava%20Founder.jfif', alt: 'Kabelo Gopane, founder of Gava Originator Digital Tech'},
-    {src: 'Kabeloat%20DY.jpg', alt: 'Kabelo Gopane at DY'}
+    {src: 'Gava%20Founder.jfif', alt: 'Kabelo Gopane, founder of Gava Originator Digital Tech'}
   ];
   let founderPhotoIndex = 0;
   window.setInterval(() => {
