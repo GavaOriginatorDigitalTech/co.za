@@ -390,3 +390,30 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 @media(prefers-reduced-motion:reduce){
   .service-card:hover,.work-card:hover .work-preview{transform:none}
 }
+
+
+/* Mobile usability hardening — December 2026 */
+@media(max-width:700px){
+  html{scroll-padding-top:84px}
+  body{overflow-x:clip}
+  img,video{max-width:100%}
+  .menu-toggle{min-width:44px;min-height:44px}
+  .btn,.nav a,.card-link{touch-action:manipulation}
+  .project-form input,
+  .project-form select,
+  .project-form textarea,
+  .quote-card input,
+  .quote-card select,
+  .quote-card textarea,
+  .brief-card input,
+  .brief-card select,
+  .brief-card textarea{
+    box-sizing:border-box;
+    width:100%;
+    max-width:100%;
+    min-width:0;
+  }
+  .project-form button,
+  .quote-card button,
+  .brief-card button{min-height:44px}
+}
