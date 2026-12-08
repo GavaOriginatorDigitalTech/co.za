@@ -86,7 +86,8 @@ document.querySelectorAll('.service-card[data-service-link]').forEach(card => {
  
 // Rotate the founder photographs in the profile image space.
 const founderSlideshow = document.querySelector('.founder-slideshow-image');
-if (founderSlideshow) {
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (founderSlideshow && !prefersReducedMotion) {
   const founderPhotos = [
     {src: 'Founder%20at%20DY.jpg', alt: 'Kabelo Gopane at DY'},
     {src: 'Gava%20Founder.jfif', alt: 'Kabelo Gopane, founder of Gava Originator Digital Tech'},
