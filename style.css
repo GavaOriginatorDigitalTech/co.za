@@ -31,7 +31,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 .art-caption span{color:#a6a0ff}
 @keyframes brand-float{0%,100%{transform:translateY(0) rotate(-9deg)}50%{transform:translateY(-12px) rotate(-5deg)}}
 @media(max-width:700px){.hero-artwork{height:315px;width:100%;margin:0 auto}.art-monogram{width:175px;height:175px;font-size:130px}.art-ring-one{width:310px;height:205px}.art-ring-two{width:355px;height:255px}.art-orbit-dot{top:48px;right:13%}.art-caption{right:5%;bottom:40px;font-size:12px}}
-@media(max-width:380px){.hero-artwork{height:280px}.art-monogram{width:150px;height:150px;font-size:110px}.art-ring-one{width:270px;height:175px}.art-ring-two{width:310px;height:220px}}
+@media(max-width:380px){.hero-artwork{height:280px}.art-monogram{width:150px;height:150px;font-size:110px}.art-ring-one{width:270px;height:175px}.art-ring-two{width:100%;max-width:310px;height:220px}}
 @media(prefers-reduced-motion:reduce){.art-monogram{animation:none}}
 
 
@@ -369,10 +369,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offse
 :focus-visible{
   outline:3px solid var(--lime);
   outline-offset:4px;
-}
-.service-card[role="link"]:focus-visible{
-  border-color:var(--lime);
-  box-shadow:0 0 0 3px #d3ff5c35;
 }
 @media(max-width:700px){
   .service-cards{grid-template-columns:1fr;gap:14px}
