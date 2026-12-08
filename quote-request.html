@@ -115,7 +115,9 @@
         '',
         'Please review my request and let me know the next steps.'
       ].join('\n');
-      window.open('https://wa.me/27706797350?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer');
+      const whatsappUrl='https://wa.me/27706797350?text='+encodeURIComponent(message);
+      const whatsappWindow=window.open(whatsappUrl,'_blank');
+      if(whatsappWindow){whatsappWindow.opener=null;}else{window.location.assign(whatsappUrl);}
     });
   </script>
 <script>
