@@ -222,7 +222,8 @@ form.addEventListener('submit',event=>{
   }
   lines.push('','Please let me know the next steps. Thank you.');
   const url='https://wa.me/27706797350?text='+encodeURIComponent(lines.join('\n'));
-  window.open(url,'_blank','noopener,noreferrer');
+  const whatsappWindow=window.open(url,'_blank');
+  if(whatsappWindow){whatsappWindow.opener=null;}else{window.location.assign(url);}
 });
 </script>
 <script>
