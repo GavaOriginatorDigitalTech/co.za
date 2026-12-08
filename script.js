@@ -67,23 +67,7 @@ if (projectForm) {
 }
 
 
-// Make each service card open its dedicated information page.
-document.querySelectorAll('.service-card[data-service-link]').forEach(card => {
-  const destination = card.dataset.serviceLink;
-  card.addEventListener('click', event => {
-    if (event.target.closest('a,button,input,select,textarea')) return;
-    window.location.href = destination;
-  });
-  card.addEventListener('keydown', event => {
-    if (event.target !== card) return;
-    if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      window.location.href = destination;
-    }
-  });
-});
-
- 
+// Service cards use their visible, native links for keyboard and pointer navigation.
 // Rotate the founder photographs in the profile image space.
 const founderSlideshow = document.querySelector('.founder-slideshow-image');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
