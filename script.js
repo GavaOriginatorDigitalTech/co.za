@@ -62,7 +62,12 @@ if (projectForm) {
     ].join('\n');
 
     const whatsappUrl = 'https://wa.me/27706797350?text=' + encodeURIComponent(message);
-    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    const whatsappWindow = window.open(whatsappUrl, '_blank');
+    if (whatsappWindow) {
+      whatsappWindow.opener = null;
+    } else {
+      window.location.assign(whatsappUrl);
+    }
   });
 }
 
